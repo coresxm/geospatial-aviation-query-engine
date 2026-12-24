@@ -33,9 +33,11 @@ Startup menu:
 
 <img width="589" height="270" alt="Screenshot 2026-12-24 at 06 13 22" src="https://github.com/user-attachments/assets/dbe18a7e-74dc-4914-846d-a4d7fe3a8147" />
 
+
 Advanced Options:
 
 <img width="603" height="172" alt="Screenshot 2026-12-24 at 06 14 51" src="https://github.com/user-attachments/assets/5b581378-259a-4a9e-9c7a-fff23bccf5a4" />
+
 
 Entity Scanner Within Radius (Using Haversine Formula):
 
